@@ -1590,11 +1590,11 @@
     "org.keycloak.keys.KeyProvider": [
       {
         "config": {
-          "keySize": [
-            "4096"
-          ],
           "algorithm": [
             "RSA-OAEP"
+          ],
+          "keySize": [
+            "4096"
           ],
           "priority": [
             "100"
