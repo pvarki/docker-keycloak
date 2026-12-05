@@ -1593,6 +1593,9 @@
           "algorithm": [
             "RSA-OAEP"
           ],
+          "keySize": [
+            "4096"
+          ],
           "priority": [
             "100"
           ]
@@ -1643,6 +1646,9 @@
       },
       {
         "config": {
+          "keySize": [
+            "4096"
+          ],
           "priority": [
             "100"
           ]
