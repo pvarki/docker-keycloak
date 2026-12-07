@@ -32,4 +32,5 @@ RUN rm -rf /usr/lib/jvm
 USER 1000
 COPY --from=ubi-micro-build /mnt/rootfs /
 COPY custom_entrypoint.sh /custom_entrypoint.sh
+COPY themes/ /opt/keycloak/themes/
 ENTRYPOINT ["/custom_entrypoint.sh"]
